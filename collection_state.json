@@ -1,8 +1,9 @@
 {
-  "attempted_total": 4,
+  "attempted_total": 3,
   "attempts": {
-    "FISV": 3,
-    "OKTA": 1
+    "FISV": 1,
+    "RKT": 1,
+    "SN": 1
   },
   "batch_size": 510,
   "fetched_records": 502,
@@ -22,7 +23,6 @@
     "ADSK",
     "AEE",
     "AEP",
-    "AES",
     "AFL",
     "AIG",
     "AIZ",
@@ -398,6 +398,7 @@
     "REGN",
     "RF",
     "RJF",
+    "RKT",
     "RL",
     "RMD",
     "ROK",
@@ -415,6 +416,7 @@
     "SKYD",
     "SLB",
     "SMCI",
+    "SN",
     "SNA",
     "SNDK",
     "SNPS",
@@ -437,7 +439,6 @@
     "T",
     "TDG",
     "TDY",
-    "TECH",
     "TEL",
     "TER",
     "TFC",
@@ -515,7 +516,7 @@
   "membership_source": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
   "membership_status": "fresh",
   "missing_records": 1,
-  "new_records_last_batch": 0,
+  "new_records_last_batch": 2,
   "quality_critical_count": 0,
   "quality_warning_count": 6,
   "schema_refresh_attempts": {
@@ -1023,7 +1024,7 @@
     "ZBRA": 1,
     "ZTS": 1
   },
-  "schema_refresh_pending": 0,
+  "schema_refresh_pending": 2,
   "sec_last_check": {
     "ABNB": "2026-10-23|2025-12-31",
     "ACN": "2026-12-04|2026-08-31",
@@ -1150,12 +1151,12 @@
     "aborted": false,
     "contact_set": true,
     "date": "2026-12-07",
-    "due": 3,
+    "due": 0,
     "failed": 0,
     "filled": 0,
     "last_error": "",
     "no_cik": 0,
-    "nothing_to_fill": 3
+    "nothing_to_fill": 0
   },
   "stale_refresh_last_attempt": {
     "AAPL": "2026-11-09",
@@ -1191,8 +1192,8 @@
     "TSN": "2026-11-17",
     "V": "2026-11-09"
   },
-  "statement_completeness": 0.8665338645418327,
-  "status": "needs_manual_review",
+  "statement_completeness": 0.8645418326693227,
+  "status": "collecting",
   "universe": "SP500",
-  "updated_at": "2026-12-07T00:28:53+00:00"
+  "updated_at": "2026-12-07T10:10:25+00:00"
 }

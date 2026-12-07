@@ -6,7 +6,6 @@ ABBV,ABBV,AbbVie,Health Care,Biotechnology
 ACN,ACN,Accenture,Information Technology,IT Consulting & Other Services
 ADBE,ADBE,Adobe Inc.,Information Technology,Application Software
 AMD,AMD,Advanced Micro Devices,Information Technology,Semiconductors
-AES,AES,AES Corporation,Utilities,Independent Power Producers & Energy Traders
 AFL,AFL,Aflac,Financials,Life & Health Insurance
 A,A,Agilent Technologies,Health Care,Life Sciences Tools & Services
 APD,APD,Air Products,Materials,Industrial Gases
@@ -61,7 +60,6 @@ BAX,BAX,Baxter International,Health Care,Health Care Equipment
 BDX,BDX,Becton Dickinson,Health Care,Health Care Equipment
 BRK.B,BRK-B,Berkshire Hathaway,Financials,Multi-Sector Holdings
 BBY,BBY,Best Buy,Consumer Discretionary,Computer & Electronics Retail
-TECH,TECH,Bio-Techne,Health Care,Life Sciences Tools & Services
 BIIB,BIIB,Biogen,Health Care,Biotechnology
 BLK,BLK,BlackRock,Financials,Asset Management & Custody Banks
 BX,BX,Blackstone Inc.,Financials,Asset Management & Custody Banks
@@ -393,6 +391,7 @@ RSG,RSG,Republic Services,Industrials,Environmental & Facilities Services
 RMD,RMD,ResMed,Health Care,Health Care Equipment
 RVTY,RVTY,Revvity,Health Care,Health Care Equipment
 HOOD,HOOD,Robinhood Markets,Financials,Investment Banking & Brokerage
+RKT,RKT,Rocket Companies,Financials,Commercial & Residential Mortgage Finance
 ROK,ROK,Rockwell Automation,Industrials,Electrical Components & Equipment
 ROL,ROL,"Rollins, Inc.",Industrials,Environmental & Facilities Services
 ROP,ROP,Roper Technologies,Information Technology,Electronic Equipment & Instruments
@@ -407,6 +406,7 @@ SLB,SLB,Schlumberger,Energy,Oil & Gas Equipment & Services
 STX,STX,Seagate Technology,Information Technology,"Technology Hardware, Storage & Peripherals"
 SRE,SRE,Sempra,Utilities,Multi-Utilities
 NOW,NOW,ServiceNow,Information Technology,Systems Software
+SN,SN,SharkNinja,Consumer Discretionary,Household Appliances
 SHW,SHW,Sherwin-Williams,Materials,Specialty Chemicals
 SPG,SPG,Simon Property Group,Real Estate,Retail REITs
 SKYD,SKYD,Skydance,Communication Services,Movies & Entertainment

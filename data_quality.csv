@@ -73,4 +73,4 @@ WMT,info,SEC_FILLED_FIELDS,From SEC EDGAR 10-K data: sga
 DIS,info,SEC_FILLED_FIELDS,From SEC EDGAR 10-K data: all statement fields (newer 10-K)
 WDC,info,SEC_FILLED_FIELDS,From SEC EDGAR 10-K data: long_term_debt
 ZTS,info,SEC_FILLED_FIELDS,From SEC EDGAR 10-K data: short_term_debt
-FISV,missing,FINANCIALS_NOT_FETCHED,Yahoo statement attempt count: 3 / 3
+FISV,missing,FINANCIALS_NOT_FETCHED,Yahoo statement attempt count: 1 / 3
