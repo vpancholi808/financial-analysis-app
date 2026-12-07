@@ -51,6 +51,7 @@ Q,info,SEC_FILLED_FIELDS,From SEC EDGAR 10-K data: prior_preferred_equity;prior_
 REGN,info,SEC_FILLED_FIELDS,From SEC EDGAR 10-K data: preferred_equity;prior_preferred_equity
 ROK,info,SEC_FILLED_FIELDS,From SEC EDGAR 10-K data: all statement fields (newer 10-K)
 SNDK,info,SEC_FILLED_FIELDS,From SEC EDGAR 10-K data: short_term_debt
+SN,warning,GROSS_PROFIT_DISCREPANCY,Reported gross profit differs materially from revenue less COGS
 SKYD,warning,MISSING_NET_INCOME,Required source financial figure unavailable
 SKYD,warning,MISSING_OPERATING_CASH_FLOW,Required source financial figure unavailable
 SKYD,info,SEC_FILLED_FIELDS,From SEC EDGAR 10-K data: all statement fields (newer 10-K)
@@ -73,4 +74,4 @@ WMT,info,SEC_FILLED_FIELDS,From SEC EDGAR 10-K data: sga
 DIS,info,SEC_FILLED_FIELDS,From SEC EDGAR 10-K data: all statement fields (newer 10-K)
 WDC,info,SEC_FILLED_FIELDS,From SEC EDGAR 10-K data: long_term_debt
 ZTS,info,SEC_FILLED_FIELDS,From SEC EDGAR 10-K data: short_term_debt
-FISV,missing,FINANCIALS_NOT_FETCHED,Yahoo statement attempt count: 1 / 3
+FISV,missing,FINANCIALS_NOT_FETCHED,Yahoo statement attempt count: 2 / 3

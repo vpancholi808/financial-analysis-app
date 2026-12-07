@@ -1,7 +1,7 @@
 {
-  "attempted_total": 3,
+  "attempted_total": 4,
   "attempts": {
-    "FISV": 1,
+    "FISV": 2,
     "RKT": 1,
     "SN": 1
   },
@@ -518,7 +518,7 @@
   "missing_records": 1,
   "new_records_last_batch": 2,
   "quality_critical_count": 0,
-  "quality_warning_count": 6,
+  "quality_warning_count": 7,
   "schema_refresh_attempts": {
     "A": 1,
     "AAPL": 1,
@@ -910,6 +910,7 @@
     "REGN": 1,
     "RF": 1,
     "RJF": 1,
+    "RKT": 1,
     "RL": 1,
     "RMD": 1,
     "ROK": 1,
@@ -927,6 +928,7 @@
     "SKYD": 1,
     "SLB": 1,
     "SMCI": 1,
+    "SN": 1,
     "SNA": 1,
     "SNDK": 1,
     "SNPS": 1,
@@ -1024,7 +1026,7 @@
     "ZBRA": 1,
     "ZTS": 1
   },
-  "schema_refresh_pending": 2,
+  "schema_refresh_pending": 0,
   "sec_last_check": {
     "ABNB": "2026-10-23|2025-12-31",
     "ACN": "2026-12-04|2026-08-31",
@@ -1195,5 +1197,5 @@
   "statement_completeness": 0.8645418326693227,
   "status": "collecting",
   "universe": "SP500",
-  "updated_at": "2026-12-07T10:10:25+00:00"
+  "updated_at": "2026-12-07T23:56:05+00:00"
 }
