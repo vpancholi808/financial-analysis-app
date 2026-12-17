@@ -13,7 +13,9 @@ ATO,info,SEC_FILLED_FIELDS,From SEC EDGAR 10-K data: all statement fields (newer
 ADP,info,SEC_FILLED_FIELDS,From SEC EDGAR 10-K data: preferred_equity;prior_preferred_equity;short_term_debt
 AZO,info,SEC_FILLED_FIELDS,From SEC EDGAR 10-K data: all statement fields (newer 10-K)
 BIIB,info,SEC_FILLED_FIELDS,From SEC EDGAR 10-K data: short_term_debt
-AVGO,info,SEC_FILLED_FIELDS,From SEC EDGAR 10-K data: preferred_equity;prior_preferred_equity
+AVGO,warning,MISSING_NET_INCOME,Required source financial figure unavailable
+AVGO,warning,MISSING_COMMON_EQUITY,Required source financial figure unavailable
+AVGO,info,SEC_FILLED_FIELDS,From SEC EDGAR 10-K data: all statement fields (newer 10-K)
 CDNS,info,SEC_FILLED_FIELDS,From SEC EDGAR 10-K data: preferred_equity;prior_preferred_equity
 CASY,info,SEC_FILLED_FIELDS,From SEC EDGAR 10-K data: preferred_equity;prior_preferred_equity
 COR,info,SEC_FILLED_FIELDS,From SEC EDGAR 10-K data: all statement fields (newer 10-K)
@@ -49,7 +51,7 @@ KEYS,info,SEC_FILLED_FIELDS,From SEC EDGAR 10-K data: preferred_equity;prior_pre
 LEN,info,SEC_FILLED_FIELDS,From SEC EDGAR 10-K data: preferred_equity;prior_preferred_equity
 MLM,info,SEC_FILLED_FIELDS,From SEC EDGAR 10-K data: net_ppe;preferred_equity;prior_preferred_equity
 MU,info,SEC_FILLED_FIELDS,From SEC EDGAR 10-K data: all statement fields (newer 10-K)
-NDSN,info,SEC_FILLED_FIELDS,From SEC EDGAR 10-K data: preferred_equity;prior_preferred_equity
+NDSN,info,SEC_FILLED_FIELDS,From SEC EDGAR 10-K data: all statement fields (newer 10-K)
 NOC,info,SEC_FILLED_FIELDS,From SEC EDGAR 10-K data: preferred_equity;prior_preferred_equity;prior_short_term_debt;short_term_debt
 NCLH,info,SEC_FILLED_FIELDS,From SEC EDGAR 10-K data: retained_earnings
 NVDA,info,SEC_FILLED_FIELDS,From SEC EDGAR 10-K data: prior_total_liabilities;total_liabilities
