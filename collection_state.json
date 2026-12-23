@@ -1,7 +1,7 @@
 {
-  "attempted_total": 4,
+  "attempted_total": 5,
   "attempts": {
-    "FISV": 2,
+    "FISV": 3,
     "LNG": 1,
     "ROIV": 1
   },
@@ -516,7 +516,7 @@
   "membership_source": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
   "membership_status": "fresh",
   "missing_records": 1,
-  "new_records_last_batch": 2,
+  "new_records_last_batch": 0,
   "quality_critical_count": 0,
   "quality_warning_count": 9,
   "schema_refresh_attempts": {
@@ -1224,7 +1224,7 @@
     "V": "2026-11-09"
   },
   "statement_completeness": 0.852589641434263,
-  "status": "collecting",
+  "status": "needs_manual_review",
   "universe": "SP500",
-  "updated_at": "2026-12-23T18:02:14+00:00"
+  "updated_at": "2026-12-23T23:22:02+00:00"
 }
