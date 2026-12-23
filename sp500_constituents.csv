@@ -12,7 +12,6 @@ APD,APD,Air Products,Materials,Industrial Gases
 ABNB,ABNB,Airbnb,Consumer Discretionary,"Hotels, Resorts & Cruise Lines"
 AKAM,AKAM,Akamai Technologies,Information Technology,Internet Services & Infrastructure
 ALB,ALB,Albemarle Corporation,Materials,Specialty Chemicals
-ARE,ARE,Alexandria Real Estate Equities,Real Estate,Office REITs
 ALGN,ALGN,Align Technology,Health Care,Health Care Supplies
 ALLE,ALLE,Allegion,Industrials,Building Products
 LNT,LNT,Alliant Energy,Utilities,Electric Utilities
@@ -96,6 +95,7 @@ CF,CF,CF Industries,Materials,Fertilizers & Agricultural Chemicals
 CRL,CRL,Charles River Laboratories,Health Care,Life Sciences Tools & Services
 SCHW,SCHW,Charles Schwab Corporation,Financials,Investment Banking & Brokerage
 CHTR,CHTR,Charter Communications,Communication Services,Cable & Satellite
+LNG,LNG,Cheniere Energy,Energy,Oil & Gas Storage & Transportation
 CVX,CVX,Chevron Corporation,Energy,Integrated Oil & Gas
 CMG,CMG,Chipotle Mexican Grill,Consumer Discretionary,Restaurants
 CB,CB,Chubb Limited,Financials,Property & Casualty Insurance
@@ -319,7 +319,6 @@ MPWR,MPWR,Monolithic Power Systems,Information Technology,Semiconductors
 MNST,MNST,Monster Beverage,Consumer Staples,Soft Drinks & Non-alcoholic Beverages
 MCO,MCO,Moody's Corporation,Financials,Financial Exchanges & Data
 MS,MS,Morgan Stanley,Financials,Investment Banking & Brokerage
-MOS,MOS,Mosaic Company (The),Materials,Fertilizers & Agricultural Chemicals
 MSI,MSI,Motorola Solutions,Information Technology,Communications Equipment
 MSCI,MSCI,MSCI,Financials,Financial Exchanges & Data
 NDAQ,NDAQ,"Nasdaq, Inc.",Financials,Financial Exchanges & Data
@@ -393,6 +392,7 @@ RVTY,RVTY,Revvity,Health Care,Health Care Equipment
 HOOD,HOOD,Robinhood Markets,Financials,Investment Banking & Brokerage
 RKT,RKT,Rocket Companies,Financials,Commercial & Residential Mortgage Finance
 ROK,ROK,Rockwell Automation,Industrials,Electrical Components & Equipment
+ROIV,ROIV,Roivant Sciences,Health Care,Biotechnology
 ROL,ROL,"Rollins, Inc.",Industrials,Environmental & Facilities Services
 ROP,ROP,Roper Technologies,Information Technology,Electronic Equipment & Instruments
 ROST,ROST,Ross Stores,Consumer Discretionary,Apparel Retail
