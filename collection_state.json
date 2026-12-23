@@ -1,7 +1,7 @@
 {
-  "attempted_total": 3,
+  "attempted_total": 4,
   "attempts": {
-    "FISV": 1,
+    "FISV": 2,
     "LNG": 1,
     "ROIV": 1
   },
@@ -803,6 +803,7 @@
     "LITE": 1,
     "LLY": 1,
     "LMT": 1,
+    "LNG": 1,
     "LNT": 1,
     "LOW": 1,
     "LRCX": 1,
@@ -913,6 +914,7 @@
     "RKT": 1,
     "RL": 1,
     "RMD": 1,
+    "ROIV": 1,
     "ROK": 1,
     "ROL": 1,
     "ROP": 1,
@@ -1026,7 +1028,7 @@
     "ZBRA": 1,
     "ZTS": 1
   },
-  "schema_refresh_pending": 2,
+  "schema_refresh_pending": 0,
   "sec_last_check": {
     "A": "2026-12-22|2026-10-31",
     "ABNB": "2026-10-23|2025-12-31",
@@ -1167,12 +1169,12 @@
     "aborted": false,
     "contact_set": true,
     "date": "2026-12-23",
-    "due": 1,
+    "due": 0,
     "failed": 0,
     "filled": 0,
     "last_error": "",
     "no_cik": 0,
-    "nothing_to_fill": 1
+    "nothing_to_fill": 0
   },
   "stale_refresh_last_attempt": {
     "A": "2026-12-22",
@@ -1224,5 +1226,5 @@
   "statement_completeness": 0.852589641434263,
   "status": "collecting",
   "universe": "SP500",
-  "updated_at": "2026-12-23T10:38:10+00:00"
+  "updated_at": "2026-12-23T18:02:14+00:00"
 }
