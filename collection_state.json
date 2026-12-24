@@ -1169,12 +1169,12 @@
     "aborted": false,
     "contact_set": true,
     "date": "2026-12-24",
-    "due": 68,
+    "due": 0,
     "failed": 0,
     "filled": 0,
     "last_error": "",
     "no_cik": 0,
-    "nothing_to_fill": 68
+    "nothing_to_fill": 0
   },
   "stale_refresh_last_attempt": {
     "A": "2026-12-22",
@@ -1226,5 +1226,5 @@
   "statement_completeness": 0.852589641434263,
   "status": "needs_manual_review",
   "universe": "SP500",
-  "updated_at": "2026-12-24T03:34:30+00:00"
+  "updated_at": "2026-12-24T11:48:26+00:00"
 }
